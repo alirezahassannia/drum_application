@@ -1,0 +1,7 @@
+*.dart linguist-language=Dart 
+build/** linguist-vendored 
+web/** linguist-vendored 
+*.html linguist-vendored 
+*.dart linguist-language=Dart
+android/* linguist-vendored
+ios/* linguist-vendored
